@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>晨間簡報 - 2026年1月29日 星期四</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 20px;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      overflow: hidden;
+    }
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 40px 30px;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .header .date {
+      font-size: 1.2em;
+      opacity: 0.95;
+    }
+    .content {
+      padding: 30px;
+    }
+    .section {
+      margin-bottom: 35px;
+      animation: fadeIn 0.6s ease-in;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .section-title {
+      font-size: 1.5em;
+      font-weight: 600;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #333;
+      border-bottom: 2px solid #667eea;
+      padding-bottom: 8px;
+    }
+    .section-title .emoji {
+      font-size: 1.3em;
+    }
+    .section-title .badge {
+      background: #667eea;
+      color: white;
+      padding: 2px 12px;
+      border-radius: 12px;
+      font-size: 0.7em;
+      font-weight: 500;
+    }
+    .empty {
+      color: #999;
+      font-style: italic;
+      padding: 10px 0;
+    }
+    .mail-item {
+      background: #f8f9fa;
+      padding: 15px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border-left: 4px solid #667eea;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .mail-item:hover {
+      transform: translateX(5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .mail-subject {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 5px;
+    }
+    .mail-from {
+      color: #666;
+      font-size: 0.9em;
+    }
+    .event-item {
+      background: linear-gradient(90deg, #fff 0%, #f8f9fa 100%);
+      padding: 15px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border-left: 4px solid #764ba2;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .event-time {
+      background: #764ba2;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      min-width: 80px;
+      text-align: center;
+    }
+    .event-title {
+      flex: 1;
+      font-weight: 500;
+      color: #333;
+    }
+    .event-important {
+      color: #ff6b6b;
+      font-size: 1.3em;
+    }
+    .news-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .news-item:last-child {
+      border-bottom: none;
+    }
+    .news-title {
+      font-weight: 500;
+      color: #333;
+      margin-bottom: 5px;
+    }
+    .news-link {
+      color: #667eea;
+      text-decoration: none;
+      font-size: 0.85em;
+      word-break: break-all;
+    }
+    .news-link:hover {
+      text-decoration: underline;
+    }
+    .weather-box {
+      background: linear-gradient(135deg, #56CCF2 0%, #2F80ED 100%);
+      color: white;
+      padding: 20px;
+      border-radius: 12px;
+      line-height: 1.6;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      color: #999;
+      font-size: 0.9em;
+      border-top: 1px solid #eee;
+    }
+    .more-count {
+      color: #667eea;
+      font-style: italic;
+      padding: 10px 0;
+    }
+    @media (max-width: 600px) {
+      .header h1 { font-size: 1.8em; }
+      .content { padding: 20px; }
+      .event-item { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>☀️ 晨間簡報</h1>
+      <div class="date">2026年1月29日 星期四</div>
+    </div>
+    
+    <div class="content">
+      <!-- 郵件 -->
+      <div class="section">
+        <div class="section-title">
+          <span class="emoji">📧</span>
+          <span>郵件</span>
+          <span class="badge">7 封未讀</span>
+        </div>
+        
+        
+        
+          <h3 style="margin: 15px 0 10px 0; color: #666; font-size: 1.1em;">Gmail (7 封)</h3>
+          
+            <div class="mail-item">
+              <div class="mail-subject">2026 can still be your writing year</div>
+              <div class="mail-from">寄件者：&quot;Medium&quot; &lt;hello@medium.com&gt;</div>
+            </div>
+          
+            <div class="mail-item">
+              <div class="mail-subject">7 個最適合 Spa 的目的地</div>
+              <div class="mail-from">寄件者：&quot;Tripadvisor&quot; &lt;inspiration@mp1.tripadvisor.com&gt;</div>
+            </div>
+          
+            <div class="mail-item">
+              <div class="mail-subject">1 折神券免費抽🔥eSIM 只要$1元</div>
+              <div class="mail-from">寄件者：&quot;KKday 好康快報&quot; &lt;newsletter@edm.kkday.com&gt;</div>
+            </div>
+          
+            <div class="mail-item">
+              <div class="mail-subject">廚房煥新計畫：新年專屬 $100 優惠券</div>
+              <div class="mail-from">寄件者：&quot;Coupang 酷澎&quot; &lt;no_reply@e.coupang.com&gt;</div>
+            </div>
+          
+            <div class="mail-item">
+              <div class="mail-subject">【現省$999】臺灣飯店6折起🔥再享樂園買一送一🎡</div>
+              <div class="mail-from">寄件者：&quot;Trip.com&quot; &lt;Trip.com@newsletter.trip.com&gt;</div>
+            </div>
+          
+          <div class="more-count">... 還有 2 封</div>
+        
+        
+        
+      </div>
+
+      <!-- 行程 -->
+      <div class="section">
+        <div class="section-title">
+          <span class="emoji">📅</span>
+          <span>今日行程</span>
+          
+        </div>
+        <div class="empty">無安排</div>
+        
+      </div>
+
+      <!-- 天氣 -->
+      
+
+      <!-- 科技新聞 -->
+      
+
+      <!-- 金融新聞 -->
+      
+    </div>
+    
+    <div class="footer">
+      Generated by Echo ⚡ | 2026/1/29 下午6:10:12
+    </div>
+  </div>
+</body>
+</html>
